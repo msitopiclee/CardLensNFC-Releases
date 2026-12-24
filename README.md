@@ -6,7 +6,8 @@
 
 | Version | VersionCode | 安装包文件名 | 直接下载链接 |
 | :--- | :---: | :--- | :--- |
-| **v1.3.6** | `10` | `CardLensNFC-v1.3.6.apk` | [下载 v1.3.6](https://github.com/msitopiclee/CardLensNFC-Releases/raw/v1.3.6/apks/CardLensNFC-v1.3.6.apk) |
+| **v1.3.7** | `11` | `CardLensNFC-v1.3.7.apk` | [下载 v1.3.7](https://github.com/msitopiclee/CardLensNFC-Releases/raw/v1.3.7/apks/CardLensNFC-v1.3.7.apk) |
+| v1.3.6 | `10` | `CardLensNFC-v1.3.6.apk` | [下载 v1.3.6](https://github.com/msitopiclee/CardLensNFC-Releases/raw/v1.3.6/apks/CardLensNFC-v1.3.6.apk) |
 | v1.3.5 | `9` | `CardLensNFC-v1.3.5.apk` | [下载 v1.3.5](https://github.com/msitopiclee/CardLensNFC-Releases/raw/v1.3.5/apks/CardLensNFC-v1.3.5.apk) |
 | v1.3.4 | `8` | `CardLensNFC-v1.3.4.apk` | [下载 v1.3.4](https://github.com/msitopiclee/CardLensNFC-Releases/raw/main/apks/CardLensNFC-v1.3.4.apk) |
 | v1.3.2 | `6` | `CardLensNFC-v1.3.2.apk` | [下载 v1.3.2](https://github.com/msitopiclee/CardLensNFC-Releases/raw/main/apks/CardLensNFC-v1.3.2.apk) |
